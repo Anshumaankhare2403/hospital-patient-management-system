@@ -1,0 +1,28 @@
+name: clinic_queue_mobile
+description: "Clinic Queue & Doctor Assistant Management System mobile app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_secure_storage: ^9.2.4
+  http: ^1.2.2
+  intl: ^0.20.2
+  provider: ^6.1.2
+  url_launcher: ^6.3.1
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/hospital_logo.png

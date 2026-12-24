@@ -1,0 +1,10 @@
+# Environment files (keep secrets local)
+.env
+.env.*
+!.env.example
+
+# Local archives & OS files
+backend.zip
+*.zip
+.DS_Store
+Thumbs.db
